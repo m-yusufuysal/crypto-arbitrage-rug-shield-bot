@@ -1,0 +1,29 @@
+{
+  "name": "crypto-arbitrage-rug-shield-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Open-source AI Crypto Arbitrage, Perp Funding Rate, Polymarket Odds & Base/Solana Honeypot Rug-Shield Starter Bot powered by BaseGuard (RapidAPI, x402 USDC & MCP).",
+  "scripts": {
+    "arb": "node src/arb-bot.mjs",
+    "shield": "node src/rug-shield.mjs",
+    "polymarket": "node src/polymarket-monitor.mjs",
+    "launches": "node src/launches-radar.mjs",
+    "demo": "node src/arb-bot.mjs --once"
+  },
+  "keywords": [
+    "crypto-arbitrage",
+    "trading-bot",
+    "polymarket",
+    "solana-bot",
+    "base-chain",
+    "honeypot-checker",
+    "funding-rate",
+    "x402",
+    "mcp",
+    "ai-agent"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
