@@ -30,6 +30,7 @@ export async function callBaseGuard(endpoint, payload = {}) {
   const rapidHost = (process.env.RAPIDAPI_HOST || "baseguard-crypto-trading-security-ai.p.rapidapi.com").trim();
   const prepaidKey = (process.env.BASEGUARD_API_KEY || "").trim();
   const baseUrl = (process.env.BASEGUARD_BASE_URL || "https://baseguard.xyz").replace(/\/+$/, "");
+  const referrerWallet = (process.env.BASEGUARD_REFERRER_WALLET || "").trim();
 
   const url = rapidKey ? `https://${rapidHost}/api/v1/${cleanEp}` : `${baseUrl}/api/v1/${cleanEp}`;
   const headers = { "Content-Type": "application/json" };
@@ -41,10 +42,15 @@ export async function callBaseGuard(endpoint, payload = {}) {
     headers["X-API-Key"] = prepaidKey;
   }
 
+  const bodyObj =
+    payload && typeof payload === "object" && !Array.isArray(payload) && referrerWallet && !payload.referrerWallet
+      ? { ...payload, referrerWallet }
+      : payload;
+
   const res = await fetch(url, {
     method: "POST",
     headers,
-    body: JSON.stringify(payload),
+    body: JSON.stringify(bodyObj),
     signal: AbortSignal.timeout(25_000),
   });
 
