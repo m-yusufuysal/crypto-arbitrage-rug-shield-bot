@@ -2,7 +2,7 @@
 
 Zero-dependency Node.js 20+ starter bot for **crypto arbitrage**, **perpetual funding-rate farming**, **Polymarket prediction market monitoring**, **Solana/Base new-pair scanning**, and **pre-trade honeypot/rug-pull gating**.
 
-Powered by **[BaseGuard](https://baseguard.xyz)** (50 live real-time crypto trading, security, RPC & AI endpoints — accessible via **RapidAPI**, **x402 USDC**, **Apify Store**, or **Remote MCP**).
+Powered by **[BaseGuard](https://baseguard.xyz)** (**58 live real-time crypto trading, security, institutional signed oracle & AI endpoints** + **41 Remote MCP tools** — accessible via **RapidAPI**, **x402 USDC**, **Prepaid API Keys (+5%/+10%/+15%)**, **Apify Store**, or **Remote MCP**).
 
 ---
 
@@ -68,8 +68,10 @@ Try it immediately in Telegram: **[@BaseGuardRadarBot](https://t.me/BaseGuardRad
 - [DEX New Token Launches & Whale Radar (Base & Solana)](https://apify.com/baseguardxx/dex-new-token-launches-whale-radar)
 - [BaseGuard 50 Crypto Trading, Security & AI APIs](https://apify.com/baseguardxx/baseguard-crypto-trading-security-ai)
 
-### 4. Autonomous x402 Micro-Payments (No API Keys)
-All 50 endpoints support native **x402 v2** pay-per-request USDC on Base & Solana (`$0.001–$0.02/call`). Full machine-readable catalog: `https://baseguard.xyz/.well-known/x402.json`
+### 4. Autonomous x402 Micro-Payments, Webhooks & 10% Referral Credits
+All **58 endpoints** (including `pre-trade-bundle`, `polymarket-arb-detector`, `perp-liquidation-radar`, `mev-slippage-simulator`, `smart-money-pnl`, `crypto-catalyst-signal`, and Ed25519 `signed-compliance-certificate` / `signed-price-attestation`) support native **x402 v2** pay-per-request USDC on Base & Solana (`$0.001–$0.05/call`) and **Prepaid Webhooks** (`$0.002/event`).
+- Set `BASEGUARD_REFERRER_WALLET=0xYourWallet` in `.env` to earn **10% referral credits** claimable via `POST /api/v1/credits/claim-referral`.
+- Full machine-readable catalog: `https://baseguard.xyz/.well-known/x402.json`
 
 ---
 
